@@ -8,7 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#050a18;--ink:#f3f8ff;--muted:#a8b8d2;--line:rgba(85,234,255,.2);--card:#0a1630;--accent:#55eaff;--soft:#111d3b;--dark:#080f22;--mono:"DM Mono",monospace;--body:"Manrope",sans-serif}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 8%,#15244a 0%,#080f22 42%,#050a18 78%);color:var(--ink);font-family:var(--body)}a{color:inherit;text-decoration:none}.nav{height:76px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font:12px var(--mono)}.nav a:last-child{color:var(--accent)}.wrap{width:min(1120px,88vw);margin:auto}.hero{padding:65px 0 28px}.eyebrow,.label,.chip,.footer{font-family:var(--mono)}.eyebrow{font-size:10px;letter-spacing:2px;color:var(--accent)}h1{font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-4px;margin:18px 0}.hero p{max-width:720px;color:var(--muted);font-size:14px;line-height:1.8}.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.chip{font-size:10px;padding:8px 11px;border:1px solid var(--line);border-radius:99px;color:#b9eefa}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;padding:24px 0 70px}.card{background:linear-gradient(145deg,#0d1b38,#091329);border:1px solid #55eaff35;border-radius:18px;padding:24px;box-shadow:0 12px 35px #0005;min-width:0}.wide{grid-column:span 7}.side{grid-column:span 5}.third{grid-column:span 4}.card h2{font-size:20px;margin:0 0 12px}.card p,.card li{color:var(--muted);font-size:13px;line-height:1.8}.label{font-size:10px;letter-spacing:1.4px;color:var(--accent);margin-bottom:18px}.terminal{background:#030916;border:1px solid #55eaff55;border-radius:12px;padding:16px;overflow:auto;color:#d8f3ff;font:11px/1.8 var(--mono);white-space:pre}.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{display:inline-block;padding:12px 15px;border-radius:9px;background:#55eaff;color:#04101e;font:11px var(--mono)}.btn.secondary{background:#101d3a;color:#dceeff;border:1px solid #55eaff55}.footer{border-top:1px solid var(--line);padding:24px 6vw;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:10px;color:var(--muted)}.footer a{color:var(--accent)}@media(max-width:760px){.grid{grid-template-columns:1fr}.wide,.side,.third{grid-column:1}.nav{height:65px;font-size:10px}.hero{padding-top:45px}h1{letter-spacing:-2px}.card{padding:20px}}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 8%,#15244a 0%,#080f22 42%,#050a18 78%);color:var(--ink);font-family:var(--body)}a{color:inherit;text-decoration:none}.nav{height:76px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font:12px var(--mono)}.nav a:last-child{color:var(--accent)}.wrap{width:min(1120px,88vw);margin:auto}.hero{padding:65px 0 28px}.eyebrow,.label,.chip,.footer{font-family:var(--mono)}.eyebrow{font-size:10px;letter-spacing:2px;color:var(--accent)}h1{font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-4px;margin:18px 0}.hero p{max-width:720px;color:var(--muted);font-size:14px;line-height:1.8}.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.chip{font-size:10px;padding:8px 11px;border:1px solid var(--line);border-radius:99px;color:#b9eefa}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;padding:24px 0 70px}.card{background:linear-gradient(145deg,#0d1b38,#091329);border:1px solid #55eaff35;border-radius:18px;padding:24px;box-shadow:0 12px 35px #0005;min-width:0}.wide{grid-column:span 7}.side{grid-column:span 5}.third{grid-column:span 4}.card h2{font-size:20px;margin:0 0 12px}.card p,.card li{color:var(--muted);font-size:13px;line-height:1.8}.label{font-size:10px;letter-spacing:1.4px;color:var(--accent);margin-bottom:18px}.terminal{background:#030916;border:1px solid #55eaff55;border-radius:12px;padding:16px;overflow:auto;color:#d8f3ff;font:10px/1.75 var(--mono);white-space:pre}.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{display:inline-block;padding:12px 15px;border-radius:9px;background:#55eaff;color:#04101e;font:11px var(--mono)}.btn.secondary{background:#101d3a;color:#dceeff;border:1px solid #55eaff55}.footer{border-top:1px solid var(--line);padding:24px 6vw;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:10px;color:var(--muted)}.footer a{color:var(--accent)}@media(max-width:760px){.grid{grid-template-columns:1fr}.wide,.side,.third{grid-column:1}.nav{height:65px;font-size:10px}.hero{padding-top:45px}h1{letter-spacing:-2px}.card{padding:20px}}
 </style>
 </head>
 <body>
@@ -19,18 +19,42 @@
 <div class="chips"><span class="chip">JAVA</span><span class="chip">3D ARRAYS</span><span class="chip">NESTED LOOPS</span><span class="chip">SCANNER</span><span class="chip">BSIT / ITE104</span></div></section>
 <section class="grid">
 <article class="card wide"><div class="label">01 / PROJECT OVERVIEW</div><h2>About this activity</h2><p>This activity practices using a 3D array to organize student grades. The array has 2 sections, 3 students in each section, and 3 subjects for every student.</p><p>The program asks for grades, shows the stored grades, and calculates the average for each student and each section.</p></article>
-<article class="card side"><div class="label">02 / ARRAY STRUCTURE</div><h2>3D Array Details</h2><div class="terminal">double[][][] grades = new double[2][3][3];
+<article class="card side"><div class="label">02 / PROGRAM OUTPUT</div><h2>Console result preview</h2><div class="terminal">STUDENT GRADE MANAGEMENT
+--------------------------------
+[Section 1]
+Student 1 - Java: 85  Database: 90  Networking: 88
+Student 2 - Java: 80  Database: 84  Networking: 86
+Student 3 - Java: 90  Database: 92  Networking: 94
 
-Sections:  2
-Students:  3 per section
-Subjects:  3 per student
+[Section 2]
+Student 1 - Java: 78  Database: 82  Networking: 80
+Student 2 - Java: 88  Database: 85  Networking: 87
+Student 3 - Java: 91  Database: 89  Networking: 93
+
+AVERAGE CALCULATIONS
+Section 1:
+Student 1 Average: 87.67
+Student 2 Average: 83.33
+Student 3 Average: 92.00
+Overall Section 1 Average: 87.67
+
+Section 2:
+Student 1 Average: 80.00
+Student 2 Average: 86.67
+Student 3 Average: 91.00
+Overall Section 2 Average: 85.89</div><p style="font-size:10px;margin-top:10px">Sample output using example grades.</p></article>
+<article class="card third"><div class="label">03 / ARRAY STRUCTURE</div><h2>3D Array Details</h2><div class="terminal">double[][][] grades =
+    new double[2][3][3];
+
+Sections: 2
+Students: 3 per section
+Subjects: 3 per student
 
 Java
 Database
 Networking</div></article>
-<article class="card third"><div class="label">03 / OBJECTIVES</div><h2>What I practiced</h2><ul><li>Declare a 3D array.</li><li>Store and display grades.</li><li>Use nested FOR loops.</li><li>Calculate student averages.</li><li>Calculate section averages.</li></ul></article>
-<article class="card third"><div class="label">04 / PROGRAM FLOW</div><h2>How it works</h2><ol><li>Enter grades for each section.</li><li>Display all saved grades.</li><li>Add each student's subject grades.</li><li>Get each student's average.</li><li>Get the overall section average.</li></ol></article>
-<article class="card third"><div class="label">05 / SUBJECTS</div><h2>Grade Categories</h2><p>The program stores grades for these three subjects:</p><div class="chips"><span class="chip">JAVA</span><span class="chip">DATABASE</span><span class="chip">NETWORKING</span></div></article>
+<article class="card third"><div class="label">04 / OBJECTIVES</div><h2>What I practiced</h2><ul><li>Declare a 3D array.</li><li>Store and display grades.</li><li>Use nested FOR loops.</li><li>Calculate student averages.</li><li>Calculate section averages.</li></ul></article>
+<article class="card third"><div class="label">05 / PROGRAM FLOW</div><h2>How it works</h2><ol><li>Enter grades for each section.</li><li>Display all saved grades.</li><li>Add each student's subject grades.</li><li>Get each student's average.</li><li>Get the overall section average.</li></ol></article>
 <article class="card wide"><div class="label">06 / SOURCE CODE</div><h2>StudentGradeManagement.java</h2><p>Open the Java source code used for this activity.</p><div class="btns"><a class="btn" href="labs/StudentGradeManagement.java" target="_blank" rel="noopener">VIEW SOURCE CODE ↗</a><a class="btn secondary" href="labs/student-grade-lab.md" target="_blank" rel="noopener">OPEN DOCUMENTATION ↗</a></div></article>
 <article class="card side"><div class="label">07 / LEARNING NOTE</div><h2>My Reflection</h2><p>This activity helped me understand how a 3D array can organize grades by section, student, and subject. I also practiced using Scanner, nested loops, and getting averages in Java.</p></article>
 </section>
