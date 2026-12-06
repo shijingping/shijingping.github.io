@@ -1,4 +1,4 @@
-# Lab Task 03 — Student Grade Management
+# Lab Task 03 — Student Modular Grading System
 
 ## Program description
 The program asks for the student's number, name, course, and year level. It accepts three grades, calculates their average, and asks whether to display a letter grade or numeric grade.
