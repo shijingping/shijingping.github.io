@@ -73,7 +73,7 @@ public class StudentGradeMan {
 
     public static void main(String[] args) {
         try (Scanner in = new Scanner(System.in)) {
-            System.out.println("--- Student Grade Management ---");
+            System.out.println("--- Student Modular Grading System ---");
 
             System.out.print("Student Number: ");
             String studentNumber = in.nextLine();
